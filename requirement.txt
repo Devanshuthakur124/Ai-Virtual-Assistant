@@ -1,0 +1,5 @@
+pillow
+requests
+pyttsx3
+SpeechRecognition
+PyAudio
